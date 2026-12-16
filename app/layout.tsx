@@ -6,7 +6,7 @@ import { signOut } from "./actions";
 import NavLinks from "./nav-links";
 
 export const metadata: Metadata = {
-  title: "CreatiVault",
+  title: "CreatiVaulty",
   description: "Organize your card-making supplies and keep track of finished and upcoming projects.",
 };
 
@@ -21,7 +21,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
     <html lang="en">
       <body>
         <nav className="top">
-          <Link href={email ? "/dashboard" : "/"} className="brand">CreatiVault</Link>
+          <Link href={email ? "/dashboard" : "/"} className="brand">CreatiVaulty</Link>
           {email && <NavLinks />}
           <div className="right">
             {email ? (

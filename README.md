@@ -1,4 +1,4 @@
-# CreatiVault
+# CreatiVaulty
 
 A Next.js app for card makers to organize their supply libraries and keep track of upcoming and finished card projects.
 
